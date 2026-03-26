@@ -13,5 +13,6 @@ RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \
         cppcheck \
         valgrind \
         gdb \
+        libcriterion-dev
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
